@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Agent Site Manager",
+  "description": "A client-side application to manage a list of agents, their names (nom, prénom), and their assigned client sites. It allows for adding, editing, deleting, and searching agents.",
+  "requestFramePermissions": []
+}
